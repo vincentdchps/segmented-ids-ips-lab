@@ -46,7 +46,7 @@ https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-ne
 - **Attaquant** : 
      - vCPU : 2
      - RAM : 4 Go
-     - Disque : 30 Go minimum
+     - Disque : 30 Go
      - Cartes réseau : EXT
      - Hostname : kali
 
